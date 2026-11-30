@@ -9,7 +9,7 @@
     },
     "notes": "Scoop doesn't persist Data stored at:`n\"%APPDATA%\\com.pvzge.game\"`n\"%LOCALAPPDATA%\\com.pvzge.game\"",
     "url": "https://github.com/Gzh0821/pvzg_site/releases/download/0.16.31/pvzge-0.16.31.zip",
-    "hash": "56ace20f0d432fea3bafce1161e92c76c7d830066a3168867bd70d9467d31739",
+    "hash": "55b6563a36ce4d8cc35b82b5c5789bc161e92940c6ba8edc14a252bd779939fa",
     "pre_install": "Get-ChildItem \"$dir\\pvzge-*.exe\" | Rename-Item -NewName 'pvzge.exe'",
     "post_uninstall": "if ($purge) { Remove-Item \"$env:APPDATA\\com.pvzge.game\", \"$env:LOCALAPPDATA\\com.pvzge.game\" -Recurse -Force }",
     "shortcuts": [
