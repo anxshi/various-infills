@@ -1,8 +1,8 @@
 {
     "##": "Stores Data in %APPDATA%\\commet.chat\\commet directory.",
     "version": "0.5.2",
-    "homepage": "https://commet.chat/",
     "description": "Secure & privacy-respecting Matrix Client focused on providing a feature rich experience while maintaining a simple interface",
+    "homepage": "https://commet.chat/",
     "license": {
         "identifier": "AGPL-3.0-only",
         "url": "https://github.com/commetchat/commet/blob/main/LICENSE"
@@ -11,18 +11,6 @@
     "url": "https://github.com/commetchat/commet/releases/download/v0.5.2/commet-windows.zip",
     "hash": "15dca09d9f68702e6e300ff6915385a0475d2a5a90bb535d4477403f5ada2940",
     "extract_dir": "Release",
-    "post_uninstall": [
-        "if ($purge) {",
-        "    $Directories = [string[]](",
-        "        [System.IO.Path]::Combine($env:APPDATA, 'commet.chat')",
-        "    )",
-        "    $Directories.ForEach{",
-        "        if ([System.IO.Directory]::Exists($_)) {",
-        "            $null = [System.IO.Directory]::Delete($_,$true)",
-        "        }",
-        "    }",
-        "}"
-    ],
     "shortcuts": [
         [
             "Commet.exe",
@@ -31,8 +19,8 @@
     ],
     "checkver": {
         "github": "https://api.github.com/repos/commetchat/commet/releases/latest",
-        "jsonpath": "$.assets[*].browser_download_url",
-        "regex": "download/v([\\d.]+(?:\\+hotfix\\.\\d+)?)/commet-windows\\.zip"
+        "jsonpath": "$.tag_name",
+        "regex": "v([\\d.]+(?:\\+[0-9A-Za-z.-]+)?)"
     },
     "autoupdate": {
         "url": "https://github.com/commetchat/commet/releases/download/v$version/commet-windows.zip"

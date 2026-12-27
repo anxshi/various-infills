@@ -1,0 +1,50 @@
+{
+    "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
+    "version": "2026.1222.212035",
+    "description": "Free and open source instant messaging and VoIP chat app built for friends, groups, and communities.",
+    "homepage": "https://fluxer.com",
+    "license": {
+        "identifier": "AGPL-3.0-or-later",
+        "url": "https://github.com/fluxerapp/fluxer/blob/main/LICENSE"
+    },
+    "notes": [
+        "Quit Fluxer from the system tray before running 'scoop update fluxer' or 'scoop uninstall fluxer'.",
+        "This portable build does not self-update the desktop app; run 'scoop update fluxer' for new app releases. Web/UI modules still update inside '$persist_dir\\data'.",
+        "Portable mode may not register 'fluxer://' links or Start-at-login automatically (unlike the standalone installer)."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://pkgs.fluxer.com/desktop/stable/win32/x64/2026.1222.212035/portable#/dl.zip",
+            "hash": "201b4b91b7a9b2ea4b267fb548b881f762141e908943028657aa227595142c2a"
+        },
+        "arm64": {
+            "url": "https://pkgs.fluxer.com/desktop/stable/win32/arm64/2026.1222.212035/portable#/dl.zip",
+            "hash": "faba2db164afe53053ababd1667e6f0f827ac0d350f79ab22e77c9f49eed1673"
+        }
+    },
+    "shortcuts": [
+        [
+            "Fluxer.exe",
+            "Fluxer"
+        ]
+    ],
+    "persist": "data",
+    "checkver": {
+        "url": "https://pkgs.fluxer.com/desktop/stable/win32/x64/latest",
+        "jsonpath": "$.version"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://pkgs.fluxer.com/desktop/stable/win32/x64/$version/portable#/dl.zip"
+            },
+            "arm64": {
+                "url": "https://pkgs.fluxer.com/desktop/stable/win32/arm64/$version/portable#/dl.zip"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256",
+            "regex": "^\\s*$sha256(?:\\s|$)"
+        }
+    }
+}
