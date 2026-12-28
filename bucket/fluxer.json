@@ -1,6 +1,6 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "2026.1221.210856",
+    "version": "2026.1228.24436",
     "description": "Free and open source instant messaging and VoIP chat app built for friends, groups, and communities.",
     "homepage": "https://fluxer.com",
     "license": {
@@ -14,12 +14,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://pkgs.fluxer.com/desktop/stable/win32/x64/2026.1221.210856/portable#/dl.zip",
-            "hash": "201b4b91b7a9b2ea4b267fb548b881f762141e908943028657aa227595142c2a"
+            "url": "https://pkgs.fluxer.com/desktop/stable/win32/x64/2026.1228.24436/portable#/dl.zip",
+            "hash": "7dac607558797481a1d355f35cd3d4ba9b99a848390b686ddb24f3a79c108f6e"
         },
         "arm64": {
-            "url": "https://pkgs.fluxer.com/desktop/stable/win32/arm64/2026.1221.210856/portable#/dl.zip",
-            "hash": "faba2db164afe53053ababd1667e6f0f827ac0d350f79ab22e77c9f49eed1673"
+            "url": "https://pkgs.fluxer.com/desktop/stable/win32/arm64/2026.1228.24436/portable#/dl.zip",
+            "hash": "e092261ef3adb61b94f03499f297809b971dd0e27d7ab9c1acd986918df1c23e"
         }
     },
     "shortcuts": [
